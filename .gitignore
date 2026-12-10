@@ -1,0 +1,13 @@
+# Maven ビルド生成物
+**/target/
+
+# VS Code / Java 言語サーバーのローカル設定
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS 生成ファイル
+Thumbs.db
+.DS_Store
